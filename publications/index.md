@@ -10,9 +10,11 @@ Here is an archive for my (co-)authored conference papers, workshop papers and t
 
 ## 2026 {#paper-2026}
 
-[1] <u>Yisong Miao</u>, Jian Zhu, Vered Shwartz (2026) <u><i>LLMs Infer Cultural Context but Fail to Apply It When Responding.</i></u> Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), Budapest, Hungary (To appear). [[PDF](https://yisong.me/publications/emnlp26-CAPRI-CR.pdf)] [[Data and Code](https://github.com/YisongMiao/CAPRI)] <br>
+[1] <u>Yisong Miao</u>, Jian Zhu, Vered Shwartz (2026) <u><i>LLMs Infer Cultural Context but Fail to Apply It When Responding.</i></u> Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP 2026), Budapest, Hungary. [[PDF](https://yisong.me/publications/emnlp26-CAPRI-CR.pdf)] [[Data and Code](https://github.com/YisongMiao/CAPRI)] <br>
 
 [2] Nura Tamton, <u>Yisong Miao</u>, Min-Yen Kan (2026) <u><i>REPA: Reproducibility Evaluation via an Autonomous Pipeline Architecture.</i></u> ICML 2026 Workshop AI4Science. [[OpenReview](https://openreview.net/forum?id=lfOyOMFZ4d)] <br>
+
+[3] Xi Ai, Vamshi Krishna Bonagiri, Monojit Choudhury, Abdoul Jalil Djiberou Mahamadou, Esther Gan, Zhijing Jin, Min-Yen Kan, Seunghun J. Lee, <u>Yisong Miao</u>, Margot Mieskes, Aurélie Névéol, Yajing Yang (2026) <u><i>The Future of NLP Needs Ethical Considerations: An Interactive Tutorial for Researchers and Students.</i></u> Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics: Tutorial Abstracts (AACL-IJCNLP 2026), Hengqin, China (Tutorial). [[PDF](https://aclanthology.org/2026.aacl-tutorials.2.pdf)] [[Tutorial Website](https://ethics.aclweb.org/tutorials/AACL_IJCNLP_2026/)] <br>
 
 
 ## 2025 {#paper-2025}

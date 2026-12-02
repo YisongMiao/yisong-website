@@ -29,12 +29,17 @@ My work involves developing new datasets, evaluation methods, and inference algo
 
 See also [my homepage at our group](https://wing.comp.nus.edu.sg/author/yisong-miao/). 
 
-## Preprints
+## Recent Work
 
 [🐾1] <i><u>LLMs Infer Cultural Context but Fail to Apply It When Responding.</u></i> <br>
 <u>Yisong Miao</u>, Jian Zhu, Vered Shwartz <br>
-**EMNLP 2026 (to appear)** <br>
+**EMNLP 2026** <br>
 [[PDF](https://yisong.me/publications/emnlp26-CAPRI-CR.pdf)] [[Slides](https://yisong.me/publications/emnlp26-CAPRI-Slides.pdf)] [[Poster](https://yisong.me/publications/emnlp26-CAPRI-Poster.pdf)] [[Data and Code](https://github.com/YisongMiao/CAPRI)] <br>
+
+[🐾2] <i><u>The Future of NLP Needs Ethical Considerations: An Interactive Tutorial for Researchers and Students.</u></i> <br>
+Xi Ai, Vamshi Krishna Bonagiri, Monojit Choudhury, Abdoul Jalil Djiberou Mahamadou, Esther Gan, Zhijing Jin, Min-Yen Kan, Seunghun J. Lee, <u>Yisong Miao</u>, Margot Mieskes, Aurélie Névéol, Yajing Yang <br>
+**AACL-IJCNLP 2026 (tutorial)** <br>
+[[PDF](https://aclanthology.org/2026.aacl-tutorials.2.pdf)] [[Tutorial Website](https://ethics.aclweb.org/tutorials/AACL_IJCNLP_2026/)] <br>
 
 ## Papers
 I only list my **🔝 3️⃣ 📜** here ([Complete list](publications) is also available):
