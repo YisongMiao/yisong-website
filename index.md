@@ -41,7 +41,7 @@ Xi Ai, Vamshi Krishna Bonagiri, Monojit Choudhury, Abdoul Jalil Djiberou Mahamad
 **AACL-IJCNLP 2026 (tutorial)** <br>
 [[PDF](https://aclanthology.org/2026.aacl-tutorials.2.pdf)] [[Tutorial Website](https://ethics.aclweb.org/tutorials/AACL_IJCNLP_2026/)] <br>
 
-## Papers
+## Paper Archive
 I only list my **🔝 3️⃣ 📜** here ([Complete list](publications) is also available):
 
 [📜1] <i><u>Discursive Circuits: How Do Language Models Understand Discourse Relations?</u></i> <br>
